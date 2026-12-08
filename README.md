@@ -1,15 +1,15 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/manningstinson/manningstinson/raw/main/images/top-dark.png">
-  <img alt="Manning Stinson: I build software for health, wellness, and human recovery" src="https://github.com/manningstinson/manningstinson/raw/main/images/top-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/manningstinson/manningstinson/raw/main/images/top2-dark.png">
+  <img alt="Manning Stinson: I build software for health, wellness, and human recovery" src="https://github.com/manningstinson/manningstinson/raw/main/images/top2-light.png">
 </picture>
 
 <a href="https://github.com/Manning-Stinson-MMS-Art"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/manningstinson/manningstinson/raw/main/images/card-msart-dark.png">
-  <img alt="Manning Stinson | MMS Art: software, client work and art" src="https://github.com/manningstinson/manningstinson/raw/main/images/card-msart-light.png" width="49%">
+  <img alt="Manning Stinson | MMS Art: software, client work and art" src="https://github.com/manningstinson/manningstinson/raw/main/images/card-msart-light.png" width="48%">
 </picture></a>
 <a href="https://github.com/Train5d"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/manningstinson/manningstinson/raw/main/images/card-train5d-dark.png">
-  <img alt="Train5D: a digital health platform" src="https://github.com/manningstinson/manningstinson/raw/main/images/card-train5d-light.png" width="49%">
+  <img alt="Train5D: a digital health platform" src="https://github.com/manningstinson/manningstinson/raw/main/images/card-train5d-light.png" width="48%">
 </picture></a>
 
 Web apps, client portals and websites for health and wellness practices, shaped by an artist's eye and hands-on care work.
