@@ -21,9 +21,7 @@ Then came the hands-on work, coaching movement in water and now patient care, wh
 
 ## Work with me
 
-I build web apps, client portals and websites for health and wellness practices, grounded in what bodies and care work actually need.
-
-**[Book a 20-minute call](https://manningstinson.com/contact)** to talk through your project.
+I build web apps, client portals and websites for health and wellness practices, so **[book a 20-minute call](https://manningstinson.com/contact)** to talk through your project.
 
 ## What I'm building
 
