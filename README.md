@@ -1,30 +1,31 @@
-![Manning Stinson: I build software for health, wellness, and human recovery](https://github.com/manningstinson/manningstinson/raw/main/banner.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/manningstinson/manningstinson/raw/main/images/top-dark.png">
+  <img alt="Manning Stinson: I build software for health, wellness, and human recovery" src="https://github.com/manningstinson/manningstinson/raw/main/images/top-light.png">
+</picture>
 
-I build software for health, wellness, and human recovery. My background is in digital design, with a heart for whole-person wellness. Two things I run:
+<a href="https://github.com/Manning-Stinson-MMS-Art"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/manningstinson/manningstinson/raw/main/images/card-msart-dark.png">
+  <img alt="Manning Stinson | MMS Art: software, client work and art" src="https://github.com/manningstinson/manningstinson/raw/main/images/card-msart-light.png" width="49%">
+</picture></a>
+<a href="https://github.com/Train5d"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/manningstinson/manningstinson/raw/main/images/card-train5d-dark.png">
+  <img alt="Train5D: a digital health platform" src="https://github.com/manningstinson/manningstinson/raw/main/images/card-train5d-light.png" width="49%">
+</picture></a>
 
-## Manning Stinson | MMS Art
+Web apps, client portals and websites for health and wellness practices, shaped by an artist's eye and hands-on care work.
 
-Software, client work and art. [Organization](https://github.com/Manning-Stinson-MMS-Art) · [manningstinson.com](https://manningstinson.com)
-
-## Train5D
-
-A digital health platform built on five pillars: mindset, nutrition, sleep, posture, and exercise. [Organization](https://github.com/Train5d) · [train5d.com](https://train5d.com)
+**Need one? [Book a 20-minute call](https://manningstinson.com/contact).**
 
 ## Currently building
 
-- **Train5D**: the health platform, its training app, blog, shop and shared design system
-- **Groundwork**: personal finance
-- **Route to RN**: a study platform
-- **JunctionHQ**: job search
+- [Train5D](https://train5d.com): a digital health platform built on five pillars
+- [Groundwork](https://groundwork.money): personal finance
+- Route to RN: a study platform
+- [JunctionHQ](https://junctionhq.work): job search
 
-## Stack
+## About
 
-Next.js, React, TypeScript, Node.js, PostgreSQL, MySQL, Sass, Cloudflare.
-
-## Interests
-
-Medical illustration, anatomy and physiology, how the brain learns and retains information, reading, writing and blogging.
-
-## Stay connected
+Stack: Next.js, React, TypeScript, Node.js, PostgreSQL, MySQL, Sass, Cloudflare.
+Interests: medical illustration, anatomy and physiology, how the brain learns, reading and writing.
 
 [Website](https://manningstinson.com) · [Blog](https://blog.manningstinson.com) · [LinkedIn](https://www.linkedin.com/company/manningstinson/) · [Pinterest](https://www.pinterest.com/manningstinson/)
