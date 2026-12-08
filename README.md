@@ -45,4 +45,4 @@ I choose the tools to fit the project, so I'll bring in others when the work cal
 
 ## Find me online
 
-[manningstinson.com](https://manningstinson.com) · [LinkedIn](https://www.linkedin.com/company/manningstinson/) · [Pinterest](https://www.pinterest.com/manningstinson/)
+[manningstinson.com](https://manningstinson.com) · [LinkedIn](https://www.linkedin.com/in/manningstinson/) · [Pinterest](https://www.pinterest.com/manningstinson/)
