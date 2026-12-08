@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/manningstinson/manningstinson/raw/main/images/top2-dark.png">
-  <img alt="Manning Stinson: I build software for health, wellness, and human recovery" src="https://github.com/manningstinson/manningstinson/raw/main/images/top2-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/manningstinson/manningstinson/raw/main/images/top4-dark.png">
+  <img alt="Manning Stinson: I build software for health, wellness, and human recovery" src="https://github.com/manningstinson/manningstinson/raw/main/images/top4-light.png">
 </picture>
 
 <a href="https://github.com/Manning-Stinson-MMS-Art"><picture>
