@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/manningstinson/manningstinson/raw/main/images/v3-header-dark.png">
-  <img alt="Manning Stinson: I build software for health, wellness, and human recovery" src="https://github.com/manningstinson/manningstinson/raw/main/images/v3-header-light.png">
+  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/manningstinson/manningstinson/raw/main/images/v5-header-dark.png">
+  <img alt="Manning Stinson: I build software for health, wellness, and human recovery" src="https://github.com/manningstinson/manningstinson/raw/main/images/v5-header-light.png">
 </picture>
 
 Web apps, client portals and websites for health and wellness practices, shaped by an artist's eye and hands-on care work.
