@@ -41,6 +41,8 @@ I run two companies: **[Train5D](https://github.com/Train5d)**, a digital health
 **Payments and AI:** Stripe, the Claude API  
 **Infrastructure:** DigitalOcean, Cloudflare
 
+I choose the tools to fit the project, so I'll bring in others when the work calls for&nbsp;them.
+
 ## Links
 
 [Website](https://manningstinson.com) · [Blog](https://blog.manningstinson.com) · [Case studies](https://manningstinson.com/case-studies) · [LinkedIn](https://www.linkedin.com/company/manningstinson/) · [Pinterest](https://www.pinterest.com/manningstinson/)
