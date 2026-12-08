@@ -5,9 +5,7 @@
 
 ## About
 
-I'm a **developer and painter** in Tulsa, Oklahoma, building software for health, wellness and human&nbsp;recovery.
-
-I also work as a Patient Care Technician on a stepdown ICU unit and coach movement in water, which keeps me close to the people I build&nbsp;for.
+I'm a **developer and painter** in Tulsa, Oklahoma, building software for health, wellness and human recovery. I also work as a Patient Care Technician on a stepdown ICU unit and coach movement in water, which keeps me close to the people I build&nbsp;for.
 
 ## How it started
 
