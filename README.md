@@ -36,9 +36,10 @@ I run two companies: **[Train5D](https://github.com/Train5d)**, a digital health
 ## Stack
 
 **Front end:** React, Next.js, TypeScript, Sass  
-**Back end:** Node.js, Python  
+**Back end:** Node.js, Express, Python  
 **Data:** PostgreSQL, MySQL  
-**Hosting:** Cloudflare  
+**Payments and AI:** Stripe, the Claude API  
+**Infrastructure:** DigitalOcean, Cloudflare
 
 ## Links
 
