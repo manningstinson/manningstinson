@@ -5,25 +5,25 @@
 
 ## About
 
-I'm a **developer and painter** in Tulsa, Oklahoma, building software for health, wellness and human recovery.
+I'm a **developer and painter** in Tulsa, Oklahoma, building software for health, wellness and human&nbsp;recovery.
 
-I also work as a **Patient Care Technician on a stepdown ICU unit** and coach movement in water, so I know the people I build for.
+I also work as a Patient Care Technician on a stepdown ICU unit and coach movement in water, which keeps me close to the people I build&nbsp;for.
 
 ## How it started
 
-I've been building things for **eighteen years**, but the thread through all of it isn't code. It's an eye for balance I learned painting abstract works long before I opened a code editor.
+I've been building things for **eighteen years**, but the thread running through all of it isn't code. It's an eye for balance I learned from painting abstract works, long before I ever opened a code&nbsp;editor.
 
-Color, spacing and rhythm decide where a brushstroke goes. They also decide where a button goes, and whether a screen feels calm or chaotic.
+Color, spacing and rhythm decide where a brushstroke goes. They decide where a button goes, too, and whether a screen feels calm or&nbsp;chaotic.
 
-Then came the hands-on work, coaching movement in water and now patient care, while I study toward my RN license. It turned out to be one job: **pay close attention to a system, notice what's really happening, and respond to that.**
+Then came hands-on work: coaching movement in water, and now patient care, while I study toward my RN license. It all turned out to be one job: **pay close attention to a system, notice what's really happening, and respond to&nbsp;that.**
 
 [Read the full story &rarr;](https://manningstinson.com/about)
 
 ## Work with me
 
-I build web apps, client portals and websites for health and wellness practices, and the easiest way to start is a **[20-minute call](https://manningstinson.com/contact)** where we talk through your project.
+I build web apps, client portals and websites for health and wellness practices, and the easiest way to start is a **[20-minute call](https://manningstinson.com/contact)** to talk through your&nbsp;project.
 
-**Never worked with a developer?** Start with my [plain-language guides for practice owners](https://blog.manningstinson.com), beginning with [what happens in the first 20 minutes](https://blog.manningstinson.com/post/the-first-20-minutes).
+**Never worked with a developer?** Start with my [plain-language guides for practice owners](https://blog.manningstinson.com), beginning with [what to expect in the first 20&nbsp;minutes](https://blog.manningstinson.com/post/the-first-20-minutes).
 
 ## What I'm building
 
