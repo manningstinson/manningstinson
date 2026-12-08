@@ -31,7 +31,7 @@ I build web apps, client portals and websites for health and wellness practices,
 
 ## Two companies
 
-I run two companies. **[Train5D](https://github.com/Train5d)** is a digital health platform built on five pillars of wellness, and **[Manning Stinson](https://github.com/Manning-Stinson-MMS-Art)** is home to my client web projects, my art shop and my&nbsp;paintings.
+I run two companies: **[Train5D](https://github.com/Train5d)**, a digital health platform built on five pillars of wellness, and **[Manning Stinson](https://github.com/Manning-Stinson-MMS-Art)**, where I build websites and apps for clients and make my&nbsp;paintings.
 
 ## Stack
 
